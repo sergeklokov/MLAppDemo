@@ -1,0 +1,157 @@
+Set log file path to C:\Users\SKlok\AppData\Local\Temp\MLVSTools\logs\SentimentModel-KOOGMJ.txt
+start multiclass classification
+Evaluate Metric: MacroAccuracy
+Available Trainers: LGBM,FASTFOREST,FASTTREE,LBFGS,SDCA
+Training time in second: 60
+Use cross validation with fold: 5
+|      Trainer                             MacroAccuracy Duration    |
+|--------------------------------------------------------------------|
+|0     FastTreeOva                         0.6643     4.4000         |
+|1     FastForestOva                       0.7180     3.6930         |
+|2     FastTreeOva                         0.6715     2.8960         |
+|3     FastForestOva                       0.7180     3.8490         |
+|4     SdcaMaximumEntropyMulti             0.5000     0.4350         |
+|5     LightGbmMulti                       0.6823     1.5950         |
+|6     FastForestOva                       0.7405     5.1290         |
+|7     LbfgsMaximumEntropyMulti            0.7086     0.6440         |
+|8     SdcaLogisticRegressionOva           0.5000     0.8040         |
+|9     FastForestOva                       0.7180     3.8630         |
+|10    LbfgsLogisticRegressionOva          0.7001     0.6320         |
+|11    LbfgsMaximumEntropyMulti            0.6563     0.3160         |
+|12    FastForestOva                       0.7428     9.1870         |
+|13    LightGbmMulti                       0.7593     2.8350         |
+[Source=AutoMLExperiment, Kind=Info] cancel training because cancellation token is invoked...
+|--------------------------------------------------------------------|
+|                          Experiment Results                        |
+|--------------------------------------------------------------------|
+|                               Summary                              |
+|--------------------------------------------------------------------|
+|ML Task: multiclass classification                                  |
+|Dataset: D:\Repos\MLAppDemo\MLAppDemo\sentiment labelled sentences\yelp_labelled.txt|
+|Label : col1                                                        |
+|Total experiment time :    59.0000 Secs                             |
+|Total number of models explored: 15                                 |
+|--------------------------------------------------------------------|
+|                        Top 5 models explored                       |
+|--------------------------------------------------------------------|
+|      Trainer                             MacroAccuracy Duration    |
+|--------------------------------------------------------------------|
+|13    LightGbmMulti                       0.7593     2.8350         |
+|12    FastForestOva                       0.7428     9.1870         |
+|6     FastForestOva                       0.7405     5.1290         |
+|1     FastForestOva                       0.7180     3.6930         |
+|3     FastForestOva                       0.7180     3.8490         |
+|--------------------------------------------------------------------|
+Generate code behind files
+Set up code snippet: //Load sample data
+var sampleData = new SentimentModel.ModelInput()
+{
+    Col0 = @"Crust is not good.",
+};
+
+//Load model and predict output
+var result = SentimentModel.Predict(sampleData);
+
+
+
+Copying generated code to project...
+Copying SentimentModel.training.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+Copying SentimentModel.evaluate.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+COMPLETED
+
+
+Updating nuget dependencies...
+Starting update NuGet dependencies async.
+Installing nuget package, package ID: Microsoft.ML.LightGbm, package Version: 4.0.0
+Copying SentimentModel.consumption.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+Microsoft.ML.LightGbm has been updated successfully
+Installing nuget package, package ID: Microsoft.ML, package Version: 4.0.0
+Microsoft.ML has been updated successfully
+COMPLETED
+start multiclass classification
+Evaluate Metric: MacroAccuracy
+Available Trainers: LGBM,FASTFOREST,FASTTREE,LBFGS,SDCA
+Training time in second: 60
+Use cross validation with fold: 5
+Set up code snippet: //Load sample data
+var sampleData = new SentimentModel.ModelInput()
+{
+    Col0 = @"Crust is not good.",
+};
+
+//Load model and predict output
+var result = SentimentModel.Predict(sampleData);
+
+|      Trainer                             MacroAccuracy Duration    |
+|--------------------------------------------------------------------|
+|0     FastTreeOva                         0.6643     2.6870         |
+|1     LightGbmMulti                       0.6823     1.0850         |
+|2     FastForestOva                       0.7180     3.8470         |
+|3     FastTreeOva                         0.7382     3.2700         |
+|4     FastForestOva                       0.7185     4.0110         |
+|5     FastTreeOva                         0.7481     3.2290         |
+|6     LightGbmMulti                       0.7403     12.4920        |
+|7     LbfgsMaximumEntropyMulti            0.7086     0.4340         |
+|8     LightGbmMulti                       0.7600     9.7480         |
+|9     FastTreeOva                         0.7580     3.7370         |
+|10    LbfgsLogisticRegressionOva          0.7001     0.5540         |
+|11    LightGbmMulti                       0.7424     4.6450         |
+|12    FastTreeOva                         0.7359     3.1540         |
+|13    LbfgsMaximumEntropyMulti            0.6759     0.2850         |
+|14    SdcaLogisticRegressionOva           0.5000     0.7920         |
+|15    LbfgsMaximumEntropyMulti            0.7617     0.5500         |
+|16    LbfgsLogisticRegressionOva          0.6772     0.6740         |
+|17    LbfgsMaximumEntropyMulti            0.8131     0.5750         |
+|18    LbfgsMaximumEntropyMulti            0.8168     0.5010         |
+|19    LbfgsMaximumEntropyMulti            0.8157     0.7790         |
+|20    LbfgsMaximumEntropyMulti            0.7089     0.2360         |
+|21    SdcaMaximumEntropyMulti             0.5000     0.2910         |
+|22    LbfgsLogisticRegressionOva          0.7139     0.4340         |
+|23    LbfgsMaximumEntropyMulti            0.8102     0.4010         |
+|24    LbfgsMaximumEntropyMulti            0.7697     0.9250         |
+[Source=AutoMLExperiment, Kind=Info] cancel training because cancellation token is invoked...
+|--------------------------------------------------------------------|
+|                          Experiment Results                        |
+|--------------------------------------------------------------------|
+|                               Summary                              |
+|--------------------------------------------------------------------|
+|ML Task: multiclass classification                                  |
+|Dataset: D:\Repos\MLAppDemo\MLAppDemo\sentiment labelled sentences\yelp_labelled.txt|
+|Label : col1                                                        |
+|Total experiment time :    59.0000 Secs                             |
+|Total number of models explored: 26                                 |
+|--------------------------------------------------------------------|
+|                        Top 5 models explored                       |
+|--------------------------------------------------------------------|
+|      Trainer                             MacroAccuracy Duration    |
+|--------------------------------------------------------------------|
+|18    LbfgsMaximumEntropyMulti            0.8168     0.5010         |
+|19    LbfgsMaximumEntropyMulti            0.8157     0.7790         |
+|17    LbfgsMaximumEntropyMulti            0.8131     0.5750         |
+|23    LbfgsMaximumEntropyMulti            0.8102     0.4010         |
+|24    LbfgsMaximumEntropyMulti            0.7697     0.9250         |
+|--------------------------------------------------------------------|
+[Source=AutoMLExperiment, Kind=Info] cancel training because cancellation token is invoked...
+Set up code snippet: //Load sample data
+var sampleData = new SentimentModel.ModelInput()
+{
+    Col0 = @"Crust is not good.",
+};
+
+//Load model and predict output
+var result = SentimentModel.Predict(sampleData);
+
+Generate code behind files
+
+
+Copying generated code to project...
+Copying SentimentModel.consumption.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+Copying SentimentModel.training.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+Copying SentimentModel.evaluate.cs to folder: D:\Repos\MLAppDemo\MLAppDemo
+COMPLETED
+
+
+Updating nuget dependencies...
+Starting update NuGet dependencies async.
+Installing nuget package, package ID: Microsoft.ML, package Version: 4.0.0
+COMPLETED
